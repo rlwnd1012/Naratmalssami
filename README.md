@@ -1,6 +1,6 @@
 # 나랏말싸미 · Naratmalssami
 
-[한국어](#한국어) · [English](#english) · [GitHub](https://github.com/alvin0407/Naratmalssami)
+[한국어](#한국어) · [English](#english) · [GitHub](https://github.com/rlwnd1012/Naratmalssami)
 
 ## 한국어
 
